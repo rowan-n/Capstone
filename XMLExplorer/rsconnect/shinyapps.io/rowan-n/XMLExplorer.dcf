@@ -1,0 +1,13 @@
+name: XMLExplorer
+title: XMLExplorer
+username: rowan-n
+account: rowan-n
+server: shinyapps.io
+hostUrl: https://api.shinyapps.io/v1
+appId: 18654838
+appGuid:
+bundleId: 12958186
+url: https://rowan-n.shinyapps.io/XMLExplorer/
+version: 1
+asMultiple: FALSE
+asStatic: FALSE
